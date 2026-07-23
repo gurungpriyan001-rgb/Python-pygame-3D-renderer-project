@@ -26,3 +26,5 @@ d -forward
 
 q -up
 e -down
+
+arrow keys to rotate your camera
